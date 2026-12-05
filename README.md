@@ -5,5 +5,7 @@
 <a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2FMYSTECHAOS"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FMYSTECHAOS&label=%E2%82%8D%E1%90%A2.%20.%E1%90%A2%E2%82%8E&labelColor=%23449c84&countColor=%23cad182&style=flat" /></a>
 <div></div>
 
+<img src="https://file.garden/ar3ZTaQyJvnIk4_N/butters%20(2).jpg"/> <img src="https://file.garden/ar3ZTaQyJvnIk4_N/ezgif.com-cut.gif"/> <img src="https://file.garden/ar3ZTaQyJvnIk4_N/fbwbutters.jpg"/>
+
   | ${\color{green} friends + all my accs}$ <details><summary> </summary>  friends <div> [noah](https://github.com/fairypaws) [ale](https://github.com/frontskew) <div> my other accs/userclaims <div> [main](https://github.com/limpdeftmet) [agnosticangel](https://github.com/agnosticangel) [shrimpo](https://github.com/ST-ANGERR) [damien](https://github.com/THE-SON-OF-SATAN) |
 | -------- |
