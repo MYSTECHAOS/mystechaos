@@ -7,7 +7,8 @@
 
 <div align="center" />
 
-<a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2FMYSTECHAOS"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FMYSTECHAOS&label=%E2%82%8D%E1%90%A2.%20.%E1%90%A2%E2%82%8E&labelColor=%23449c84&countColor=%23cad182&style=flat" /></a>
+<a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2FMYSTECHAOS"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FMYSTECHAOS&label=%E2%82%8D%E1%90%A2.%20.%E1%90%A2%E2%82%8E&labelColor=%23449c84&countColor=%23cad182&style=flat" />
+
 <div></div>
 
 <div align="center" />
