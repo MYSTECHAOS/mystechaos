@@ -7,5 +7,10 @@
 
 <img src="https://file.garden/ar3ZTaQyJvnIk4_N/butters%20(2).jpg"/> <img src="https://file.garden/ar3ZTaQyJvnIk4_N/ezgif.com-cut.gif"/> <img src="https://file.garden/ar3ZTaQyJvnIk4_N/fbwbutters.jpg"/>
 
+<div align="center" />
+  
   | ${\color{green} friends + all my accs}$ <details><summary> </summary>  friends <div> [noah](https://github.com/fairypaws) [ale](https://github.com/frontskew) <div> my other accs/userclaims <div> [main](https://github.com/limpdeftmet) [agnosticangel](https://github.com/agnosticangel) [shrimpo](https://github.com/ST-ANGERR) [damien](https://github.com/THE-SON-OF-SATAN) |
 | -------- |
+
+<div></div>
+
