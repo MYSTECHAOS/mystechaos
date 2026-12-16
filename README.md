@@ -24,4 +24,4 @@
 <h6> art credit - grymmeoir on tumblr</h6> 
 please be nice to me i dont want my feelings hurt anymore im 19 i wont befriend anyone super young u can int but i wont be ur friend
 
-  <img height="40" src="https://file.garden/ar3ZTaQyJvnIk4_N/writing-a-letter-butters-stotch.gif" />
+<div> <img height="100" src="https://file.garden/ar3ZTaQyJvnIk4_N/writing-a-letter-butters-stotch.gif" />
