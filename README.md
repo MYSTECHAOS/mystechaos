@@ -20,7 +20,7 @@
 
 
 
-<img align="left" height="200" width="300" src="https://file.garden/ar3ZTaQyJvnIk4_N/5e74b64eca9c66ed87befdf65005b354.jpg" /> ₍ᐢ..ᐢ₎♡ ${\color{gold} quick about me / byi}$  c+h and interaction is always ok! ask to bmf via chat, atabook, whisp. i follow back friends! **DNI dark/proship, kyman + cartters, sp kids yumes.**
+<img align="left" height="200" width="300" src="https://file.garden/ar3ZTaQyJvnIk4_N/5e74b64eca9c66ed87befdf65005b354.jpg" /> ₍ᐢ..ᐢ₎♡ ${\color{gold} quick about me / byi}$  c+h and interaction is always ok! ask to bmf via chat, atabook, whisp. i follow back friends! **DNI dark/proship, kyman + cartters, sp kids yumes. stay away ur so gross**
 <h6> art credit - grymmeoir on tumblr</h6> 
 please be nice to me i dont want my feelings hurt anymore im 19 i wont befriend anyone super young u can int but i wont be ur friend
 
