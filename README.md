@@ -12,8 +12,9 @@
 
 <div align="center" />
   
-  | ${\color{green} friends + all my accs}$ <details><summary> </summary>  friends <div> [noah](https://github.com/fairypaws) [ale](https://github.com/frontskew) <div> my other accs/userclaims <div> [main](https://github.com/limpdeftmet) [agnosticangel](https://github.com/agnosticangel) [shrimpo](https://github.com/ST-ANGERR) [damien](https://github.com/THE-SON-OF-SATAN) |
+  | ${\color{green} friends + all my accs}$ <details><summary> </summary>  friends <div> [noah](https://github.com/fairypaws) [ale](https://github.com/frontskew) [penguin](https://github.com/terrancemephesto) <DIV> ${\color{purple}if‎‎ oomf‎‎ dm‎‎ or‎‎ msg‎‎ on‎‎ ata‎‎ to‎‎ be‎‎ added }$ <div> my other accs/userclaims <div> [main](https://github.com/limpdeftmet) [mystechaos](https://github.com/MYSTECHAOS) [shrimpo](https://github.com/ST-ANGERR) [damien](https://github.com/THE-SON-OF-SATAN) |
 | -------- |
+
 
 <div></div>
 
